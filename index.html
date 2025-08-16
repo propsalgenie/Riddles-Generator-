@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>اردو پہیلی جنریٹر</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --bg-color: #111827;
+        --text-color: #e5e7eb;
+        --text-color-muted: #9ca3af;
+        --card-bg: rgba(17, 24, 39, 0.6);
+        --border-color: #374151;
+        --accent-glow: #14b8a6;
+        --accent-text: #5eead4;
+        --accent-text-muted: #99f6e4;
+        --button-bg: #374151;
+        --button-bg-hover: #4b5563;
+        --button-text: var(--accent-text);
+        --bg-gradient-start: rgba(20, 184, 166, 0.1);
+        --correct-bg: rgba(22, 163, 74, 0.8);
+        --incorrect-bg: rgba(220, 38, 38, 0.8);
+      }
+
+      html.light {
+        --bg-color: #f9fafb;
+        --text-color: #1f2937;
+        --text-color-muted: #6b7281;
+        --card-bg: rgba(255, 255, 255, 0.6);
+        --border-color: #e5e7eb;
+        --accent-glow: #059669;
+        --accent-text: #047857;
+        --accent-text-muted: #a7f3d0;
+        --button-bg: #e5e7eb;
+        --button-bg-hover: #d1d5db;
+        --button-text: var(--accent-text);
+        --bg-gradient-start: rgba(16, 185, 129, 0.1);
+        --correct-bg: rgba(34, 197, 94, 0.8);
+        --incorrect-bg: rgba(239, 68, 68, 0.8);
+      }
+      
+      body {
+        font-family: 'Poppins', sans-serif;
+        background-color: var(--bg-color);
+        color: var(--text-color);
+        background-image: radial-gradient(circle at 25% 25%, var(--bg-gradient-start), transparent 40%);
+        transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+      }
+      .urdu-font {
+        font-family: 'Noto Nastaliq Urdu', serif;
+        line-height: 2.5;
+      }
+      @keyframes shake {
+        10%, 90% { transform: translate3d(-1px, 0, 0); }
+        20%, 80% { transform: translate3d(2px, 0, 0); }
+        30%, 50%, 70% { transform: translate3d(-4px, 0, 0); }
+        40%, 60% { transform: translate3d(4px, 0, 0); }
+      }
+      .shake {
+        animation: shake 0.5s cubic-bezier(.36,.07,.19,.97) both;
+      }
+      .selection\:bg-teal-500::selection {
+        background-color: var(--accent-glow);
+        color: var(--bg-color);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.1.1/",
+    "react": "https://esm.sh/react@^19.1.1",
+    "react-dom/": "https://esm.sh/react-dom@^19.1.1/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.14.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

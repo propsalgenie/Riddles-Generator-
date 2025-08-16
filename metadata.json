@@ -1,0 +1,5 @@
+{
+  "name": "Urdu Paheli Generator",
+  "description": "An application that uses AI to generate unique and clever riddles in the Urdu language. Users can play a 10-riddle challenge with multiple-choice answers.",
+  "requestFramePermissions": []
+}
